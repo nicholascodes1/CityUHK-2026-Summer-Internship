@@ -1,0 +1,27 @@
+What is gradient descent?  
+Gradient descent is a concept used in cost
+minimisation to help a neural network tune its weights and biases so the
+expected behaviour of the network is achieved. Cost in the context of machine
+learning is the numerical difference between the neural network’s output and the
+expected output. To minimise cost and hence increase the network’s accuracy,
+gradient descent can be used to find the minimum cost. The premise of the
+algorithm for a given function is to start at input and then figure out which
+direction you should step to lower the output. If you keep on stepping towards
+the input with the lower output value, you will eventually hit a local minimum.
+Steps to find local minimums are typically proportional to slope to prevent
+overshooting. This an be applied for a function with an n number of inputs. In
+this case, inputs are stored in a column vector and the negative gradient of the
+cost function is similarly, a vector that tell you which changes to all the
+weights and biases will cause the greatest decrease in the output.
+
+How does my future relate to AI?  
+I am actually quite interested in systems
+engineering and industrial engineering so I believe that if I pursue this path,
+I will need to be very comfortable and proficient in not only using AI tools but
+building custom AI models. AI will likely become a staple part of my workflow as
+a partner for brainstorming, answering my questions, explaining things and
+helping me organise things. For this summer internship I am particularly interested
+in learning how to use some of the python machine learning libraries so I can run my own 
+experiments and build my own applications. 
+
+
