@@ -1,0 +1,31 @@
+ID,Name,Age,Job,City,ExperienceYears,WeeklyStudyHours,PythonScore,ProjectScore,Salary,Remote
+1,Alice,17,Student,Hong Kong,0,8,78,82,,False
+2,Ben,18,Student,Shenzhen,0,10,85,88,,False
+3,Chloe,24,Data Analyst,Hong Kong,2,6,91,89,26000,True
+4,Daniel,29,Engineer,Guangzhou,5,4,76,84,34000,False
+5,Emma,31,Teacher,Hong Kong,7,5,72,90,32000,False
+6,Felix,26,Designer,Shenzhen,3,7,68,81,28000,True
+7,Grace,22,Data Analyst,Macau,1,9,88,86,24000,True
+8,Henry,35,Engineer,Hong Kong,11,3,82,92,45000,False
+9,Ivy,28,Researcher,Guangzhou,4,8,94,95,38000,True
+10,Jack,19,Student,Hong Kong,0,6,65,74,,False
+11,Kelly,27,Data Analyst,Shenzhen,4,7,89,91,31000,True
+12,Leo,33,Engineer,Macau,9,2,73,87,41000,False
+13,Mia,,Designer,Hong Kong,2,6,70,79,27000,True
+14,Noah,41,Manager,Shenzhen,16,2,64,88,52000,False
+15,Olivia,25,Researcher,Hong Kong,2,11,96,94,30000,True
+16,Peter,30,Teacher,Guangzhou,6,4,75,83,31000,False
+17,Queenie,23,Data Analyst,Hong Kong,1,10,92,90,25000,True
+18,Ryan,37,Engineer,Shenzhen,13,3,80,93,48000,False
+19,Sophia,20,Student,Macau,0,12,87,85,,False
+20,Thomas,32,Designer,Hong Kong,8,5,74,,35000,True
+21,Uma,45,Manager,Guangzhou,20,1,61,86,58000,False
+22,Victor,27,Researcher,Hong Kong,3,9,93,96,36000,True
+23,Wendy,21,Student,Shenzhen,0,7,81,80,,False
+24,Xavier,34,Engineer,Hong Kong,10,4,84,91,44000,True
+25,Yuki,29,Data Analyst,Macau,5,8,90,92,33000,True
+26,Zoe,26,Teacher,Shenzhen,3,6,77,85,29000,False
+27,Aaron,38,Manager,Hong Kong,14,2,69,89,50000,False
+28,Bella,24,Designer,Guangzhou,2,9,79,84,27500,True
+29,Caleb,28,Researcher,Hong Kong,4,10,,93,37000,True
+30,Diana,36,Engineer,Shenzhen,12,3,83,94,47000,False
